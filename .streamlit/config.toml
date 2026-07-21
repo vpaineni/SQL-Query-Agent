@@ -1,0 +1,21 @@
+[theme]
+base = "dark"
+primaryColor = "#22d3ee"
+backgroundColor = "#020617"
+secondaryBackgroundColor = "#0f172a"
+textColor = "#dae2fd"
+borderColor = "#1e293b"
+codeBackgroundColor = "#020617"
+codeTextColor = "#8aebff"
+linkColor = "#2fd9f4"
+redColor = "#f43f5e"
+orangeColor = "#f59e0b"
+greenColor = "#10b981"
+blueColor = "#2fd9f4"
+violetColor = "#bdc2ff"
+font = "Geist, Inter, sans-serif"
+headingFont = "Geist, Inter, sans-serif"
+codeFont = "JetBrains Mono, monospace"
+baseFontSize = 16
+baseFontWeight = 400
+showSidebarBorder = false
