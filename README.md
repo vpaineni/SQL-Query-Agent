@@ -6,6 +6,8 @@ Users can work with the connected sample PostgreSQL database or upload their own
 
 **Repository:** [vpaineni/SQL-Query-Agent](https://github.com/vpaineni/SQL-Query-Agent)
 
+**Website:** [SQL Query Agent](https://sql-queryagent-vpaineni.streamlit.app/)
+
 ## Features
 
 ### Query Workspace
